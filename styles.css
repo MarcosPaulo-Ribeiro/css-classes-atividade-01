@@ -1,0 +1,54 @@
+/* Siga as orientações no arquivo README para concluir o exercício */
+
+.container {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    /*1*/
+    background-color: green;
+    /*6*/
+    color: black;
+}
+
+/*2*/
+.cabecalho {
+    color: #e100ff;
+    text-align: center;
+}
+
+/*3*/
+.titulo-principal{
+    color: aqua;
+    font-weight: bold;
+    font-size: 32px;
+}
+
+/*4*/
+.subtitulo{
+    color: antiquewhite;
+}
+
+/*5*/
+.conteudo {
+    background-color:greenyellow;
+    /*7*/
+    color: blue;
+}
+
+/*desafio*/
+.conteudo p{
+    color:#E4005A;
+    font-size: 42px;
+}
+
+ /*desafio plus*/
+.conteudo p.terceiro {
+    color:purple;
+    text-decoration: underline;
+}
+
+/*desafio plus 2*/
+@media (max-width: 480px) {
+    .container {
+    background-color:#ADD8E6;
+}
+}
